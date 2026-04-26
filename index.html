@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greymill Brands — Building Brands That Belong in Every Home</title>
+  <meta name="description" content="Greymill Brands is a Chicago-based consumer goods company building a portfolio of better-for-you food and beverage brands sold across major U.S. retailers." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .fade-in.visible { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================ NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="9" cy="9" r="7.5" stroke="white" stroke-width="1.5"/>
+          <circle cx="9" cy="9" r="2" fill="white"/>
+          <line x1="9" y1="1.5" x2="9" y2="7" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="9" y1="11" x2="9" y2="16.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="1.5" y1="9" x2="7" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="11" y1="9" x2="16.5" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="logo-wordmark">
+        <span class="logo-primary">Greymill</span>
+        <span class="logo-secondary">Brands</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="brands.html">Our Brands</a>
+      <a href="about.html">About</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="news.html">News</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </div>
+    <button class="nav-mobile-toggle" onclick="toggleMobileNav()" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><line x1="3" y1="6" x2="19" y2="6" stroke="white" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="11" x2="19" y2="11" stroke="white" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="16" x2="19" y2="16" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="nav-mobile-menu" id="mobileNav">
+    <a href="brands.html">Our Brands</a>
+    <a href="about.html">About</a>
+    <a href="sustainability.html">Sustainability</a>
+    <a href="news.html">News</a>
+    <a href="careers.html">Careers</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- ============================================================ HERO -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span></span>
+        Chicago, IL &nbsp;·&nbsp; Est. 1997
+      </div>
+      <h1 class="hero-title">
+        Building brands that belong in <em>every home</em>
+      </h1>
+      <p class="hero-subtitle">
+        Greymill Brands is a Chicago-based consumer goods company with a portfolio of four better-for-you food and beverage brands sold across Amazon, Walmart, Target, Instacart, and 40+ retail channels nationwide.
+      </p>
+      <div class="hero-actions">
+        <a href="brands.html" class="btn btn-primary btn-lg">Explore Our Brands</a>
+        <a href="about.html" class="btn btn-outline btn-lg">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-brands-grid">
+      <div class="hero-brand-card">
+        <div class="hero-brand-dot" style="background:#C5451A;"></div>
+        <div class="hero-brand-name">Crestline Kitchen</div>
+        <div class="hero-brand-cat">Condiments, Sauces &amp; Dressings</div>
+      </div>
+      <div class="hero-brand-card">
+        <div class="hero-brand-dot" style="background:#2D7A3E;"></div>
+        <div class="hero-brand-name">Fieldwell</div>
+        <div class="hero-brand-cat">Better-for-You Snacks &amp; Bars</div>
+      </div>
+      <div class="hero-brand-card">
+        <div class="hero-brand-dot" style="background:#0E7490;"></div>
+        <div class="hero-brand-name">Breva</div>
+        <div class="hero-brand-cat">Functional Beverages &amp; Hydration</div>
+      </div>
+      <div class="hero-brand-card">
+        <div class="hero-brand-dot" style="background:#8B6914;"></div>
+        <div class="hero-brand-name">Stoneleaf Pantry</div>
+        <div class="hero-brand-cat">Cooking Oils, Vinegars &amp; Staples</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-bar-inner">
+    <div class="stat-item">
+      <div class="stat-value">4</div>
+      <div class="stat-label">Brands</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">552</div>
+      <div class="stat-label">Active SKUs</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">40+</div>
+      <div class="stat-label">Retail Channels</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">~850</div>
+      <div class="stat-label">Employees</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">1997</div>
+      <div class="stat-label">Est. Chicago, IL</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ BRANDS SECTION -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div>
+        <div class="section-label">Our Portfolio</div>
+        <h2 class="section-title">Four brands.<br>One purpose.</h2>
+        <p class="section-body mt-2">From pantry staples to functional beverages, our brands share a commitment to clean ingredients, honest flavors, and products that make everyday life a little better.</p>
+      </div>
+      <a href="brands.html" class="btn btn-ghost">View All Brands</a>
+    </div>
+
+    <div class="brands-grid">
+
+      <!-- Crestline Kitchen -->
+      <div class="brand-card fade-in">
+        <div class="brand-card-accent" style="background:var(--crestline);"></div>
+        <div class="brand-card-body">
+          <div class="brand-logo-text" style="color:var(--crestline);">Crestline<span style="font-weight:400;color:var(--grey-600);"> Kitchen</span></div>
+          <div class="brand-tagline">Restaurant-quality flavor, clean-label ingredients</div>
+          <div class="brand-meta">
+            <div class="brand-meta-item"><strong>182</strong>SKUs</div>
+            <div class="brand-meta-item"><strong>$148M</strong>Revenue</div>
+          </div>
+        </div>
+        <div class="brand-card-footer">
+          <span>Condiments · Sauces · Dressings</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+      <!-- Fieldwell -->
+      <div class="brand-card fade-in">
+        <div class="brand-card-accent" style="background:var(--fieldwell);"></div>
+        <div class="brand-card-body">
+          <div class="brand-logo-text" style="color:var(--fieldwell);">fieldwell</div>
+          <div class="brand-tagline">Real ingredients. Real energy.</div>
+          <div class="brand-meta">
+            <div class="brand-meta-item"><strong>163</strong>SKUs</div>
+            <div class="brand-meta-item"><strong>$127M</strong>Revenue</div>
+          </div>
+        </div>
+        <div class="brand-card-footer">
+          <span>Snack Bars · Trail Mix · Grain Snacks</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+      <!-- Breva -->
+      <div class="brand-card fade-in">
+        <div class="brand-card-accent" style="background:var(--breva);"></div>
+        <div class="brand-card-body">
+          <div class="brand-logo-text" style="color:var(--breva);">breva</div>
+          <div class="brand-tagline">Hydration with purpose</div>
+          <div class="brand-meta">
+            <div class="brand-meta-item"><strong>118</strong>SKUs</div>
+            <div class="brand-meta-item"><strong>$72M</strong>Revenue</div>
+          </div>
+        </div>
+        <div class="brand-card-footer">
+          <span>Functional Beverages · Electrolytes</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+      <!-- Stoneleaf Pantry -->
+      <div class="brand-card fade-in">
+        <div class="brand-card-accent" style="background:var(--stoneleaf);"></div>
+        <div class="brand-card-body">
+          <div class="brand-logo-text" style="color:var(--stoneleaf);">Stoneleaf<span style="font-weight:400;color:var(--grey-600);"> Pantry</span></div>
+          <div class="brand-tagline">The pantry staples you can actually trust</div>
+          <div class="brand-meta">
+            <div class="brand-meta-item"><strong>89</strong>SKUs</div>
+            <div class="brand-meta-item"><strong>$35M</strong>Revenue</div>
+          </div>
+        </div>
+        <div class="brand-card-footer">
+          <span>Oils · Vinegars · Baking Essentials</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ ABOUT TEASER -->
+<section class="about-teaser section">
+  <div class="about-teaser-bg"></div>
+  <div class="about-teaser-inner">
+    <div>
+      <div class="section-label" style="color:var(--amber-light);">Our Story</div>
+      <h2 class="section-title light" style="margin-bottom:1.25rem;">Nearly three decades of building brands from the Midwest out</h2>
+      <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.75;margin-bottom:2rem;">What started as a specialty condiment manufacturer on Chicago's West Side has grown into a four-brand portfolio reaching millions of households across the country. We've stayed independent, stayed focused, and stayed true to the belief that better ingredients lead to better outcomes — for our consumers, our retail partners, and our team.</p>
+      <a href="about.html" class="btn btn-primary">Read Our Full Story</a>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker">97</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1997</div>
+          <div class="timeline-text">Founded in Chicago by James Whitmore as a specialty condiment company. Crestline Kitchen launches in regional Midwest grocery.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker">08</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2008</div>
+          <div class="timeline-text">Acquires Stoneleaf Pantry, expanding into cooking oils, vinegars, and baking essentials. Distribution reaches 18 states.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker">17</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2017</div>
+          <div class="timeline-text">Strategic portfolio pivot toward better-for-you. Greymill launches dedicated ecommerce and digital commerce division.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker">19</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2019</div>
+          <div class="timeline-text">Acquires Fieldwell, a high-growth snack bar brand with a cult following on Target.com and Amazon. National expansion begins.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker">21</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2021</div>
+          <div class="timeline-text">Launches Breva as a DTC-first functional beverage brand. Achieves $10M in direct sales in year one before expanding into retail.</div>
+        </div>
+      </div>
+      <div class="timeline-item" style="padding-bottom:0;">
+        <div class="timeline-marker" style="background:rgba(212,121,59,0.3);border-color:var(--amber-light);">26</div>
+        <div class="timeline-content" style="padding-bottom:0;">
+          <div class="timeline-year">Today</div>
+          <div class="timeline-text">$382M in annual revenue. 552 SKUs. 40+ retail channels. ~850 employees. And still building.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ NEWS SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div>
+        <div class="section-label">Latest News</div>
+        <h2 class="section-title">What's happening at Greymill</h2>
+      </div>
+      <a href="news.html" class="btn btn-ghost">All News</a>
+    </div>
+
+    <div class="news-grid">
+
+      <div class="news-card fade-in">
+        <div class="news-card-body">
+          <span class="news-card-tag" style="background:rgba(212,121,59,0.1);color:var(--amber-dark);">Press Release</span>
+          <div class="news-card-date">March 14, 2026</div>
+          <div class="news-card-title">Greymill Brands Reports Record Revenue in FY2025, Driven by Breva and Fieldwell Growth</div>
+          <div class="news-card-excerpt">The company posted $382M in net revenue for fiscal year 2025, a 14% increase year-over-year, with Breva growing 38% and Fieldwell adding 2,800 new Target doors.</div>
+        </div>
+        <a href="news.html" class="news-card-link">Read More <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+
+      <div class="news-card fade-in">
+        <div class="news-card-body">
+          <span class="news-card-tag" style="background:rgba(45,122,62,0.1);color:var(--fieldwell);">Brand News</span>
+          <div class="news-card-date">January 22, 2026</div>
+          <div class="news-card-title">Fieldwell Expands into 2,800 Additional Target Stores Nationwide</div>
+          <div class="news-card-excerpt">Following a successful regional test, Fieldwell snack bars and trail mixes will now be available in all Target locations across the continental U.S., effective February 1.</div>
+        </div>
+        <a href="news.html" class="news-card-link">Read More <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+
+      <div class="news-card fade-in">
+        <div class="news-card-body">
+          <span class="news-card-tag" style="background:rgba(14,116,144,0.1);color:var(--breva);">Brand News</span>
+          <div class="news-card-date">November 10, 2025</div>
+          <div class="news-card-title">Breva Launches Electrolyte+ Pro Line in Partnership with Whole Foods Market</div>
+          <div class="news-card-excerpt">The new Electrolyte+ Pro line, formulated with clean electrolytes and zero artificial sweeteners, launches exclusively in all 530 Whole Foods Market locations before broader retail rollout in Q1 2026.</div>
+        </div>
+        <a href="news.html" class="news-card-link">Read More <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ SUSTAINABILITY TEASER -->
+<section class="section-sm" style="background:var(--cream);">
+  <div class="container">
+    <div style="background:var(--navy);border-radius:var(--radius-lg);padding:3rem 3.5rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;" class="fade-in">
+      <div>
+        <div class="section-label" style="color:var(--amber-light);">Sustainability</div>
+        <h3 style="font-size:1.5rem;font-weight:700;color:var(--white);margin-bottom:0.5rem;letter-spacing:-0.01em;">Better for people. Better for the planet.</h3>
+        <p style="color:rgba(255,255,255,0.6);font-size:14px;max-width:520px;line-height:1.65;">We're committed to clean ingredients, responsible sourcing, and reducing our environmental footprint across all four brands by 2030.</p>
+      </div>
+      <a href="sustainability.html" class="btn btn-primary" style="flex-shrink:0;">Our Commitments</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="nav-logo" style="display:inline-flex;align-items:center;gap:10px;">
+          <div class="logo-mark">
+            <svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="white" stroke-width="1.5"/><circle cx="9" cy="9" r="2" fill="white"/><line x1="9" y1="1.5" x2="9" y2="7" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="9" y1="11" x2="9" y2="16.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1.5" y1="9" x2="7" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="11" y1="9" x2="16.5" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="logo-wordmark"><span class="logo-primary">Greymill</span><span class="logo-secondary">Brands</span></div>
+        </a>
+        <p class="footer-brand-desc">Building a portfolio of better-for-you food and beverage brands for everyday American households. Chicago-born since 1997.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Our Brands</div>
+        <div class="footer-links">
+          <a href="brands.html#crestline">Crestline Kitchen</a>
+          <a href="brands.html#fieldwell">Fieldwell</a>
+          <a href="brands.html#breva">Breva</a>
+          <a href="brands.html#stoneleaf">Stoneleaf Pantry</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="about.html">About Greymill</a>
+          <a href="leadership.html">Leadership</a>
+          <a href="sustainability.html">Sustainability</a>
+          <a href="careers.html">Careers</a>
+          <a href="news.html">News</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-links">
+          <a href="contact.html">Get in Touch</a>
+          <a href="mailto:media@greymillbrands.com">Media Inquiries</a>
+          <a href="mailto:careers@greymillbrands.com">Careers</a>
+          <a href="mailto:investor@greymillbrands.com">Investor Relations</a>
+        </div>
+        <div style="margin-top:1.25rem;font-size:13px;color:rgba(255,255,255,0.4);line-height:1.7;">233 S Wacker Drive, Suite 4400<br>Chicago, IL 60606</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Greymill Brands, Inc. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

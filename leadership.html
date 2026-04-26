@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leadership — Greymill Brands</title>
+  <meta name="description" content="Meet the Greymill Brands leadership team — experienced executives in CPG, retail, ecommerce, and consumer insights." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .fade-in.visible { opacity: 1; transform: none; }
+    .leader-card { display: flex; flex-direction: column; }
+    .leader-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .leader-card.featured .leader-header { align-items: flex-start; }
+    .leader-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 9px; border-radius: 100px; background: rgba(212,121,59,0.15); color: var(--amber); margin-top: 4px; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark"><svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="white" stroke-width="1.5"/><circle cx="9" cy="9" r="2" fill="white"/><line x1="9" y1="1.5" x2="9" y2="7" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="9" y1="11" x2="9" y2="16.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1.5" y1="9" x2="7" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="11" y1="9" x2="16.5" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+      <div class="logo-wordmark"><span class="logo-primary">Greymill</span><span class="logo-secondary">Brands</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="brands.html">Our Brands</a>
+      <a href="about.html" class="active">About</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="news.html">News</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </div>
+    <button class="nav-mobile-toggle" onclick="toggleMobileNav()" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><line x1="3" y1="6" x2="19" y2="6" stroke="white" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="11" x2="19" y2="11" stroke="white" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="16" x2="19" y2="16" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="nav-mobile-menu" id="mobileNav">
+    <a href="brands.html">Our Brands</a><a href="about.html">About</a><a href="sustainability.html">Sustainability</a><a href="news.html">News</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="container page-hero-content">
+    <div class="page-hero-breadcrumb">
+      <a href="index.html">Home</a><span>/</span><a href="about.html">About</a><span>/</span><span style="color:rgba(255,255,255,0.65);">Leadership</span>
+    </div>
+    <h1 class="page-hero-title">Leadership Team</h1>
+    <p class="page-hero-subtitle">Our team brings decades of experience in CPG brand building, retail commerce, digital strategy, and operations — united by a shared belief that better food deserves better execution.</p>
+  </div>
+</section>
+
+<!-- LEADERSHIP GRID -->
+<section class="section">
+  <div class="container">
+
+    <!-- FOUNDERS / C-SUITE -->
+    <div class="section-label fade-in">Executive Leadership</div>
+    <h2 class="section-title fade-in" style="margin-bottom:2.5rem;">C-Suite &amp; Founders</h2>
+
+    <div class="leadership-grid" style="margin-bottom:3rem;">
+
+      <!-- James Whitmore -->
+      <div class="leader-card featured fade-in" style="grid-column:span 1;">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:var(--navy-dark);">JW</div>
+          <div>
+            <div class="leader-name" style="color:var(--white);">James Whitmore</div>
+            <div class="leader-title">CEO &amp; Co-founder</div>
+            <span class="leader-badge">Founder</span>
+          </div>
+        </div>
+        <div class="leader-bio" style="color:rgba(255,255,255,0.65);">James founded Greymill in 1997 after spending his early career in restaurant management and specialty food distribution. Over 29 years, he has led the company from a single-product condiment maker to a $382M four-brand consumer goods platform. He holds a B.S. in Business Administration from the University of Illinois at Chicago and serves on the board of the Specialty Food Association. James lives in Lincoln Park with his family and is an avid supporter of Chicago's independent restaurant scene.</div>
+      </div>
+
+      <!-- Sarah Chen -->
+      <div class="leader-card fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:#1a6b8a;">SC</div>
+          <div>
+            <div class="leader-name">Sarah Chen</div>
+            <div class="leader-title">Chief Financial Officer</div>
+          </div>
+        </div>
+        <div class="leader-bio">Sarah joined Greymill in 2016 following a decade in consumer goods finance at Mondelēz International and TreeHouse Foods. She oversees all financial planning, treasury, M&amp;A, and investor relations for the company. Sarah holds an MBA from the Booth School of Business at the University of Chicago and a B.S. in Accounting from Northwestern University. She was named one of Crain's Chicago Business's "Notable CFOs" in 2024.</div>
+      </div>
+
+      <!-- Marcus Reid -->
+      <div class="leader-card fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:#5b4a8a;">MR</div>
+          <div>
+            <div class="leader-name">Marcus Reid</div>
+            <div class="leader-title">Chief Marketing Officer</div>
+          </div>
+        </div>
+        <div class="leader-bio">Marcus leads brand strategy, consumer marketing, digital commerce, and insights across all four Greymill brands. He joined in 2020 from Conagra Brands, where he served as VP of Brand Marketing for the Healthy Choice and Birds Eye portfolio. Marcus holds an MBA from Kellogg School of Management and has been a key architect of the company's better-for-you brand repositioning since 2020. He oversees Rohan Mehta's digital commerce and ecommerce insights function.</div>
+      </div>
+
+    </div>
+
+    <!-- VP LEVEL -->
+    <div class="section-label fade-in">Senior Leadership</div>
+    <h2 class="section-title fade-in" style="margin-bottom:2.5rem;">Vice Presidents &amp; Directors</h2>
+
+    <div class="leadership-grid">
+
+      <!-- Linda Okafor -->
+      <div class="leader-card fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:#7a4f2d;">LO</div>
+          <div>
+            <div class="leader-name">Linda Okafor</div>
+            <div class="leader-title">VP Sales &amp; Trade</div>
+          </div>
+        </div>
+        <div class="leader-bio">Linda oversees national retail sales and trade marketing across Walmart, Target, Kroger, Costco, and all grocery and natural channels. She joined Greymill in 2018 from Kraft Heinz, where she led the Northeast grocery sales team. Linda is based in Bentonville, AR, and manages a field sales team of 34 across the U.S.</div>
+      </div>
+
+      <!-- Derek Walsh -->
+      <div class="leader-card fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:#2d6b3a;">DW</div>
+          <div>
+            <div class="leader-name">Derek Walsh</div>
+            <div class="leader-title">VP Supply Chain</div>
+          </div>
+        </div>
+        <div class="leader-bio">Derek leads supply chain strategy, manufacturing operations, and logistics for all four brands. He joined from Treehouse Foods in 2019 and has since reduced lead times by 22% and improved in-stock rates across Walmart and Amazon to 96.4%. Derek oversees Greymill's Joliet production facility and co-manufacturing partner network.</div>
+      </div>
+
+      <!-- Priya Anand -->
+      <div class="leader-card fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:#8a3a5a;">PA</div>
+          <div>
+            <div class="leader-name">Priya Anand</div>
+            <div class="leader-title">VP Product &amp; Innovation</div>
+          </div>
+        </div>
+        <div class="leader-bio">Priya leads new product development, formulation, regulatory compliance, and sustainability initiatives across the portfolio. She joined in 2021 from Kind Snacks and led the Breva product formulation from concept to launch. Priya holds a B.S. in Food Science from Cornell and an MBA from the Ross School of Business at the University of Michigan.</div>
+      </div>
+
+      <!-- Rohan Mehta — featured -->
+      <div class="leader-card featured fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:var(--amber-dark);">RM</div>
+          <div>
+            <div class="leader-name" style="color:var(--white);">Rohan Mehta</div>
+            <div class="leader-title">Director of Ecommerce Insights</div>
+          </div>
+        </div>
+        <div class="leader-bio" style="color:rgba(255,255,255,0.65);">Rohan leads Greymill's ecommerce analytics, retail media strategy, and digital shelf management across all four brands and 40+ retail channels. He manages a team of four analysts and oversees $6.8M in annual retail media spend across Amazon, Walmart, Target, and Instacart. Since joining Greymill in 2023, Rohan has built the company's centralized digital commerce reporting infrastructure and driven a 31% improvement in content compliance scores across the portfolio. He reports directly to Marcus Reid and holds a B.S. in Statistics from the University of Illinois Urbana-Champaign and an MBA from DePaul University's Kellstadt Graduate School of Business. Prior to Greymill, Rohan spent six years in ecommerce analytics at Conagra Brands.</div>
+      </div>
+
+      <!-- Kevin Huang -->
+      <div class="leader-card fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:#3a5a8a;">KH</div>
+          <div>
+            <div class="leader-name">Kevin Huang</div>
+            <div class="leader-title">VP Technology &amp; Data</div>
+          </div>
+        </div>
+        <div class="leader-bio">Kevin leads Greymill's technology infrastructure, data engineering, and business intelligence stack. He joined in 2022 and has built the company's centralized data platform integrating retailer APIs, PIM systems, and financial reporting. Kevin previously led data engineering at Sprouts Farmers Market and holds a B.S. in Computer Science from the University of Michigan.</div>
+      </div>
+
+      <!-- Rachel Torres -->
+      <div class="leader-card fade-in">
+        <div class="leader-header">
+          <div class="leader-avatar" style="background:#4a7a5a;">RT</div>
+          <div>
+            <div class="leader-name">Rachel Torres</div>
+            <div class="leader-title">VP People &amp; Culture</div>
+          </div>
+        </div>
+        <div class="leader-bio">Rachel oversees talent acquisition, organizational development, total rewards, and the Greymill culture across all offices. She joined in 2019 and has helped grow the company from 580 to 847 employees while earning a spot on Crain's "Best Places to Work" list for three consecutive years. Rachel holds a degree in Organizational Psychology from the University of Notre Dame.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- JOIN CTA -->
+<section class="section-sm" style="background:var(--cream);">
+  <div class="container">
+    <div style="background:var(--navy);border-radius:var(--radius-lg);padding:3rem 3.5rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;" class="fade-in">
+      <div>
+        <div class="section-label" style="color:var(--amber-light);">Join the Team</div>
+        <h3 style="font-size:1.5rem;font-weight:700;color:var(--white);margin-bottom:0.5rem;">We're hiring across brands and functions</h3>
+        <p style="color:rgba(255,255,255,0.6);font-size:14px;max-width:480px;line-height:1.65;">From ecommerce analysts to brand managers and sales leaders — we're always looking for people who care about what goes in the jar as much as what goes on the shelf.</p>
+      </div>
+      <a href="careers.html" class="btn btn-primary" style="flex-shrink:0;">See Open Roles</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="nav-logo" style="display:inline-flex;align-items:center;gap:10px;">
+          <div class="logo-mark"><svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="white" stroke-width="1.5"/><circle cx="9" cy="9" r="2" fill="white"/><line x1="9" y1="1.5" x2="9" y2="7" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="9" y1="11" x2="9" y2="16.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1.5" y1="9" x2="7" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="11" y1="9" x2="16.5" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <div class="logo-wordmark"><span class="logo-primary">Greymill</span><span class="logo-secondary">Brands</span></div>
+        </a>
+        <p class="footer-brand-desc">Building a portfolio of better-for-you food and beverage brands for everyday American households. Chicago-born since 1997.</p>
+      </div>
+      <div><div class="footer-col-title">Our Brands</div><div class="footer-links"><a href="brands.html#crestline">Crestline Kitchen</a><a href="brands.html#fieldwell">Fieldwell</a><a href="brands.html#breva">Breva</a><a href="brands.html#stoneleaf">Stoneleaf Pantry</a></div></div>
+      <div><div class="footer-col-title">Company</div><div class="footer-links"><a href="about.html">About Greymill</a><a href="leadership.html">Leadership</a><a href="sustainability.html">Sustainability</a><a href="careers.html">Careers</a><a href="news.html">News</a></div></div>
+      <div><div class="footer-col-title">Contact</div><div class="footer-links"><a href="contact.html">Get in Touch</a><a href="mailto:media@greymillbrands.com">Media Inquiries</a></div><div style="margin-top:1.25rem;font-size:13px;color:rgba(255,255,255,0.4);line-height:1.7;">233 S Wacker Drive, Suite 4400<br>Chicago, IL 60606</div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Greymill Brands, Inc. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Cookie Settings</a></div></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

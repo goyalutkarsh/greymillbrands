@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sustainability — Greymill Brands</title>
+  <meta name="description" content="Greymill Brands' commitment to clean ingredients, responsible sourcing, and reducing our environmental footprint across all four brands by 2030." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .fade-in.visible { opacity: 1; transform: none; }
+    .progress-bar { height: 8px; background: var(--grey-200); border-radius: 100px; overflow: hidden; margin-top: 8px; }
+    .progress-fill { height: 100%; border-radius: 100px; transition: width 1s ease; }
+    .goal-card { background: var(--white); border: 1px solid var(--grey-200); border-radius: var(--radius-lg); padding: 1.75rem; margin-bottom: 1rem; }
+    .goal-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem; gap: 1rem; }
+    .goal-title { font-size: 15px; font-weight: 700; color: var(--navy); }
+    .goal-pct { font-size: 1.5rem; font-weight: 800; color: var(--navy); line-height: 1; }
+    .goal-target { font-size: 11px; color: var(--grey-400); font-weight: 500; }
+    .goal-desc { font-size: 13.5px; color: var(--grey-600); line-height: 1.6; margin-bottom: 0.75rem; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark"><svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="white" stroke-width="1.5"/><circle cx="9" cy="9" r="2" fill="white"/><line x1="9" y1="1.5" x2="9" y2="7" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="9" y1="11" x2="9" y2="16.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1.5" y1="9" x2="7" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="11" y1="9" x2="16.5" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+      <div class="logo-wordmark"><span class="logo-primary">Greymill</span><span class="logo-secondary">Brands</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="brands.html">Our Brands</a>
+      <a href="about.html">About</a>
+      <a href="sustainability.html" class="active">Sustainability</a>
+      <a href="news.html">News</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </div>
+    <button class="nav-mobile-toggle" onclick="toggleMobileNav()" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><line x1="3" y1="6" x2="19" y2="6" stroke="white" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="11" x2="19" y2="11" stroke="white" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="16" x2="19" y2="16" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="nav-mobile-menu" id="mobileNav">
+    <a href="brands.html">Our Brands</a><a href="about.html">About</a><a href="sustainability.html">Sustainability</a><a href="news.html">News</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="container page-hero-content">
+    <div class="page-hero-breadcrumb">
+      <a href="index.html">Home</a><span>/</span><span style="color:rgba(255,255,255,0.65);">Sustainability</span>
+    </div>
+    <h1 class="page-hero-title">Better for people.<br>Better for the planet.</h1>
+    <p class="page-hero-subtitle">Sustainability isn't a marketing initiative at Greymill — it's embedded in how we source, formulate, manufacture, and ship every product across our four brands.</p>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:3rem;">
+      <div class="section-label">Our Framework</div>
+      <h2 class="section-title">Three pillars, one commitment</h2>
+    </div>
+    <div class="sustainability-pillars">
+      <div class="pillar-card fade-in">
+        <div class="pillar-icon">🌱</div>
+        <div class="pillar-title">Clean Ingredients</div>
+        <div class="pillar-desc">Every Greymill product is free from artificial preservatives, synthetic dyes, and high-fructose corn syrup. We hold ourselves to a public "No List" that our R&amp;D team audits annually across all 552 SKUs.</div>
+      </div>
+      <div class="pillar-card fade-in">
+        <div class="pillar-icon">♻️</div>
+        <div class="pillar-title">Responsible Packaging</div>
+        <div class="pillar-desc">We are committed to making 100% of our primary packaging recyclable or compostable by 2028. As of 2025, 74% of our packaging by volume meets this standard — up from 51% in 2022.</div>
+      </div>
+      <div class="pillar-card fade-in">
+        <div class="pillar-icon">🤝</div>
+        <div class="pillar-title">Supplier Partnership</div>
+        <div class="pillar-desc">We source from 140+ ingredient and packaging suppliers. All Tier 1 suppliers sign our Responsible Sourcing Code, which covers fair labor, environmental practices, and ingredient traceability.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2030 GOALS -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;">
+      <div class="fade-in">
+        <div class="section-label">2030 Targets</div>
+        <h2 class="section-title" style="margin-bottom:1rem;">Our commitments by the numbers</h2>
+        <p style="font-size:1rem;color:var(--grey-600);line-height:1.75;margin-bottom:2rem;">In 2022, Greymill published its first public sustainability report and committed to four measurable targets by 2030. Here's where we stand as of FY2025.</p>
+
+        <div class="goal-card">
+          <div class="goal-header">
+            <div>
+              <div class="goal-title">100% Recyclable Packaging</div>
+              <div class="goal-desc">Eliminate non-recyclable primary packaging across all four brands by 2028, two years ahead of schedule.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div class="goal-pct" style="color:var(--fieldwell);">74%</div>
+              <div class="goal-target">Target: 100% by 2028</div>
+            </div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:74%;background:var(--fieldwell);"></div></div>
+        </div>
+
+        <div class="goal-card">
+          <div class="goal-header">
+            <div>
+              <div class="goal-title">30% Reduction in Scope 1 &amp; 2 Emissions</div>
+              <div class="goal-desc">Reduce direct and indirect greenhouse gas emissions from our Joliet production facility relative to our 2022 baseline.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div class="goal-pct" style="color:var(--breva);">18%</div>
+              <div class="goal-target">Target: 30% by 2030</div>
+            </div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:60%;background:var(--breva);"></div></div>
+        </div>
+
+        <div class="goal-card">
+          <div class="goal-header">
+            <div>
+              <div class="goal-title">100% Responsible Sourcing for Top 20 Ingredients</div>
+              <div class="goal-desc">All primary ingredients verified against our Responsible Sourcing Code, with full traceability to farm or origin.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div class="goal-pct" style="color:var(--amber);">85%</div>
+              <div class="goal-target">Target: 100% by 2027</div>
+            </div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:85%;background:var(--amber);"></div></div>
+        </div>
+
+        <div class="goal-card">
+          <div class="goal-header">
+            <div>
+              <div class="goal-title">5M Meals Donated via Community Table</div>
+              <div class="goal-desc">Through our Greymill Community Table program, donate shelf-stable product equivalents to food banks across Illinois and our retail markets.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div class="goal-pct" style="color:var(--crestline);">2.4M</div>
+              <div class="goal-target">Target: 5M by 2030</div>
+            </div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:48%;background:var(--crestline);"></div></div>
+        </div>
+      </div>
+
+      <!-- COMMITMENTS -->
+      <div class="fade-in">
+        <div class="section-label">What We've Done</div>
+        <h3 style="font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:1.5rem;letter-spacing:-0.01em;">Actions taken since 2022</h3>
+        <div class="commitment-list">
+          <div class="commitment-item">
+            <div class="commitment-check">✓</div>
+            <div class="commitment-text">
+              <strong>Reformulated 47 SKUs to remove artificial preservatives</strong>
+              <span>Across Crestline Kitchen and Stoneleaf Pantry — completed Q3 2023</span>
+            </div>
+          </div>
+          <div class="commitment-item">
+            <div class="commitment-check">✓</div>
+            <div class="commitment-text">
+              <strong>Installed solar panels on Joliet production facility</strong>
+              <span>Now offsets 34% of the facility's electricity consumption annually</span>
+            </div>
+          </div>
+          <div class="commitment-item">
+            <div class="commitment-check">✓</div>
+            <div class="commitment-text">
+              <strong>Transitioned Fieldwell to 100% RSPO-certified palm oil</strong>
+              <span>All Fieldwell bars and grain snacks certified as of January 2024</span>
+            </div>
+          </div>
+          <div class="commitment-item">
+            <div class="commitment-check">✓</div>
+            <div class="commitment-text">
+              <strong>Eliminated virgin plastic from Breva's bestselling SKUs</strong>
+              <span>Breva electrolyte pouches now use 40% PCR content, with full transition planned by 2026</span>
+            </div>
+          </div>
+          <div class="commitment-item">
+            <div class="commitment-check">✓</div>
+            <div class="commitment-text">
+              <strong>Published full ingredient sourcing map for top 20 ingredients</strong>
+              <span>Available to retail partners and institutional buyers on request. Publicly available in 2026 Annual Report.</span>
+            </div>
+          </div>
+          <div class="commitment-item">
+            <div class="commitment-check">✓</div>
+            <div class="commitment-text">
+              <strong>Launched Greymill Community Table food bank partnership</strong>
+              <span>2.4M meal equivalents donated since 2010 across 14 Illinois food banks and 6 national partners</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCING HIGHLIGHT -->
+<section class="section-sm" style="background:var(--navy);">
+  <div class="container fade-in">
+    <div style="text-align:center;margin-bottom:3rem;">
+      <div class="section-label" style="color:var(--amber-light);">Ingredient Sourcing</div>
+      <h2 class="section-title light" style="margin-bottom:0.75rem;">Where our ingredients come from</h2>
+      <p style="color:rgba(255,255,255,0.55);max-width:560px;margin:0 auto;font-size:1rem;line-height:1.7;">We work with over 140 ingredient and packaging suppliers across 18 countries. Our sourcing team visits key suppliers annually and publishes a full supplier list in our annual sustainability report.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;">
+      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius-lg);padding:1.5rem;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🇺🇸</div>
+        <div style="font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px;">United States</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.45);">Tomatoes, whole grains, sunflower oil, vinegar</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius-lg);padding:1.5rem;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🇪🇸</div>
+        <div style="font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px;">Spain</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.45);">Extra-virgin olive oil, smoked paprika</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius-lg);padding:1.5rem;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🇲🇽</div>
+        <div style="font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px;">Mexico</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.45);">Avocado oil, chili peppers, sea salt</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius-lg);padding:1.5rem;text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🇨🇦</div>
+        <div style="font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px;">Canada</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.45);">Oats, flaxseed, buckwheat, maple</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="nav-logo" style="display:inline-flex;align-items:center;gap:10px;">
+          <div class="logo-mark"><svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="white" stroke-width="1.5"/><circle cx="9" cy="9" r="2" fill="white"/><line x1="9" y1="1.5" x2="9" y2="7" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="9" y1="11" x2="9" y2="16.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1.5" y1="9" x2="7" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="11" y1="9" x2="16.5" y2="9" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <div class="logo-wordmark"><span class="logo-primary">Greymill</span><span class="logo-secondary">Brands</span></div>
+        </a>
+        <p class="footer-brand-desc">Building a portfolio of better-for-you food and beverage brands for everyday American households. Chicago-born since 1997.</p>
+      </div>
+      <div><div class="footer-col-title">Our Brands</div><div class="footer-links"><a href="brands.html#crestline">Crestline Kitchen</a><a href="brands.html#fieldwell">Fieldwell</a><a href="brands.html#breva">Breva</a><a href="brands.html#stoneleaf">Stoneleaf Pantry</a></div></div>
+      <div><div class="footer-col-title">Company</div><div class="footer-links"><a href="about.html">About Greymill</a><a href="leadership.html">Leadership</a><a href="sustainability.html">Sustainability</a><a href="careers.html">Careers</a><a href="news.html">News</a></div></div>
+      <div><div class="footer-col-title">Contact</div><div class="footer-links"><a href="contact.html">Get in Touch</a><a href="mailto:media@greymillbrands.com">Media Inquiries</a></div><div style="margin-top:1.25rem;font-size:13px;color:rgba(255,255,255,0.4);line-height:1.7;">233 S Wacker Drive, Suite 4400<br>Chicago, IL 60606</div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Greymill Brands, Inc. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Cookie Settings</a></div></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
